@@ -13,7 +13,7 @@
       "parameters": {
         "width": 460,
         "height": 220,
-        "content": "## Missed-Call Text-Back (Lite, MIT)\n1. Edit CONFIG in **Decide**.\n2. Set Twilio Basic Auth credentials (Account SID / Auth Token) on **Send SMS (Twilio)**.\n3. Activate. Point your Twilio number's Voice webhook at `/webhook/missed-call` and Messaging webhook at `/webhook/sms-inbound`.\nWant quote forms, owner alerts, ClickSend, business hours and AI triage? See the Pro pack."
+        "content": "## Missed-Call Text-Back (Lite, MIT)\n1. Edit CONFIG in **Decide**.\n2. Set Twilio Basic Auth credentials (Account SID / Auth Token) on **Send SMS (Twilio)**.\n3. Activate. Point your Twilio number's Voice webhook at `/webhook/missed-call` and Messaging webhook at `/webhook/sms-inbound`."
       }
     },
     {
