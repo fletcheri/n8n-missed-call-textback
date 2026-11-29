@@ -18,22 +18,7 @@ Tested end-to-end in n8n with simulated APIs (a local mock of the Twilio API); n
 
 Costs (Twilio, Oct 2026): about US$0.0515 (≈A$0.074) per SMS and US$8.25/month (≈A$11.90) for an AU mobile number, plus voice minutes.
 
-## Want more?
-The **Pro pack** adds:
-- a hosted-anywhere quote form with lead references
-- owner alert texts for missed calls, replies and quotes
-- customer replies forwarded to you
-- business-hours and after-hours messages
-- ClickSend support, plus dry-run mode
-- AI job triage
-- cost caps and webhook secrets
-- an AU compliance guide, setup docs and test scripts
-
-**Want the full Australian version?** The Tradie Missed-Call Pack (Pro) adds a quote form, owner alerts with reply forwarding, business-hours and after-hours messages, ClickSend support, dry-run mode, AI triage, SMS cost caps and full setup and compliance docs. [Get the Pro pack on Polar](https://buy.polar.sh/polar_cl_wNKkaDDNrlXuJJF3YzpJZGAGDE6wGRqWqPPYc24bL6h); questions to aussieflows@mail.grokbot.com.
-
-[Notify me when Pro is out](mailto:aussieflows@mail.grokbot.com?subject=Notify%20me%20-%20Tradie%20Missed-Call%20Pack).
-
-Rather not set this up yourself? A done-for-you managed service (we set up, monitor and maintain these automations for your business; AU, from A$99/month) is being considered. [Join the waitlist](mailto:aussieflows@mail.grokbot.com?subject=Hosted%20waitlist%20-%20Tradie%20Missed-Call%20Pack). One email if it goes ahead or doesn't, then your address is deleted.
+This template is provided free as-is under the MIT licence.
 
 ## More free AU workflows
 Other free n8n workflows for Australian small businesses (MIT, same setup style):
